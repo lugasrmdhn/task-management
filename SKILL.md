@@ -38,6 +38,12 @@
 
 - Suggest dropping, deferring, delegating or combining work that no longer serves the goal. Confirm before changing many tasks at once.
 
+## House adaptation — how lugas works
+
+- Unless lugas names an external task app, his commitments live in Muse's own tracking, goals and cron — capture the task there immediately when he states it, and confirm briefly in casual Indonesian. Do not ask him to pick a task app.
+- All dates and times are Asia/Jakarta (WIB). A date lugas gives without a time is a date, not a deadline: do not attach reminder nudges or due-time pressure he did not ask for.
+- Close a tracked item only on evidence the outcome happened (delivered, published, confirmed), never because time passed or a related activity was logged.
+
 ## Available connectors
 
 - [Todoist](/opt/hatch/connectors/todoist/CONNECTOR.md) for personal tasks, projects, labels, filters and reminders.
